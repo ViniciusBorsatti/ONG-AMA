@@ -20,7 +20,7 @@ export const site = {
   },
 
   // TODO: confirmar com a ONG antes de publicar.
-  whatsapp: '', // só números, com DDI. Ex: '5549999999999'
+  whatsapp: '554999500670', // (49) 9950-0670 · só números, com DDI
   instagram: 'ongamaconcordia',
   instagramUrl: 'https://www.instagram.com/ongamaconcordia/',
   email: '', // TODO
